@@ -1,0 +1,36 @@
+body
+{
+
+    background-color: white;
+}
+
+.footer
+{
+
+}
+
+.sample
+{
+
+    background-color: rgba(0, 0, 0, 0.05);
+
+}
+
+
+
+
+.dot {
+    height: 20px;
+    width: 20px;
+    background-color: rgb(185, 185, 140);
+    border-radius: 50%;
+    display: inline-block;
+  }
+
+  .dot2 {
+    height: 20px;
+    width: 20px;
+    background-color: rgb(3, 97, 61);
+    border-radius: 50%;
+    display: inline-block;
+  }
